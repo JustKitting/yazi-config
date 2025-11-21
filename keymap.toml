@@ -1,0 +1,25 @@
+
+[[mgr.prepend_keymap]]
+on   = "<Enter>"
+run  = "plugin smart-enter"
+desc = "Enter the child directory, or open the file"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "w" ]
+run  = "cd ~/Documents/Work"
+desc = "Cd to work folder"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "r" ]
+run  = "cd ~/Documents/Rust"
+desc = "Cd to work rust folder"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "t" ]
+run  = "cd ~/.local/share/Trash"
+desc = "Cd to trash folder"
+
+[[mgr.prepend_keymap]]
+on   = "Y"
+run  = "copy dirname --hovered"
+desc = "Copy current directory path to clipboard"
